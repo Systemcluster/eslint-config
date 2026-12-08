@@ -14,7 +14,7 @@ const valtio = {
         '**/*.d.{ts,cts,mts}',
     ],
     plugins: {
-        'valtio': eslintPluginValtio,
+        valtio: eslintPluginValtio,
     },
     languageOptions: {},
     settings: {},

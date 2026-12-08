@@ -1,0 +1,31 @@
+{
+    "$schema": "https://dprint.dev/schemas/v0.json",
+    "lineWidth": 135,
+    "indentWidth": 4,
+    "newLineKind": "lf",
+    "typescript": {
+        "semicolons": "asi",
+        "quoteStyle": "alwaysSingle",
+        "jsx.quoteStyle": "preferDouble",
+        "quoteProps": "consistent",
+        "arrowFunction.useParentheses": "force",
+        "arguments.trailingCommas": "never",
+        "parameters.trailingCommas": "never",
+        "module.sortImportDeclarations": "maintain",
+        "module.sortExportDeclarations": "maintain",
+        "maxBlankLines": 2,
+    },
+    "json": {
+        "packageJson.applyConventions": false
+    },
+    "yaml": {
+        "indentWidth": 2
+    },
+    "plugins": [
+        "npm:@dprint/typescript@0.104.0",
+        "npm:@dprint/json@0.28.2",
+        "npm:@dprint/markdown@0.30.2",
+        "npm:dprint-plugin-yaml@0.6.0",
+        "npm:@dprint/ini@0.2.0"
+    ]
+}

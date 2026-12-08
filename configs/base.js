@@ -60,6 +60,7 @@ const base = {
         'no-return-await': 'warn',
         'no-console': 'off',
         'no-undef': 'off',
+        'no-unused-private-class-members': 'warn',
         'unicorn/consistent-class-member-order': 'off',
         'unicorn/consistent-boolean-name': 'off',
         'unicorn/consistent-function-scoping': 'off',

@@ -24,7 +24,7 @@ const next = {
         },
     },
     settings: {
-        'react': {
+        react: {
             version: 'detect',
         },
     },

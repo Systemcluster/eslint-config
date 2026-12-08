@@ -16,7 +16,7 @@ const node = {
         '**/*.d.{ts,cts,mts}',
     ],
     plugins: {
-        'n': eslintPluginNode,
+        n: eslintPluginNode,
     },
     languageOptions: {
         parserOptions: {
@@ -32,7 +32,7 @@ const node = {
     },
     settings: {
         'import-x/resolver': {
-            'node': true,
+            node: true,
         },
     },
     rules: {

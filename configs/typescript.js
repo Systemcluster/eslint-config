@@ -35,7 +35,7 @@ const typescript = {
             '@typescript-eslint/parser': ['.ts', '.cts', '.mts', '.tsx', '.astro', '.vue'],
         },
         'import-x/resolver': {
-            'typescript': {
+            typescript: {
                 alwaysTryTypes: true,
             },
         },

@@ -39,7 +39,7 @@ const react = {
         },
     },
     settings: {
-        'react': {
+        react: {
             version: 'detect',
         },
     },

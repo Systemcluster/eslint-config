@@ -18,7 +18,7 @@ const astro = {
         '**/*.d.{ts,cts,mts}',
     ],
     plugins: {
-        'astro': eslintPluginAstro,
+        astro: eslintPluginAstro,
     },
     languageOptions: {
         parser: eslintParserAstro,

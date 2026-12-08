@@ -120,6 +120,22 @@ for (const [name, config] of Object.entries(presets)) {
     })
 }
 
+test('dprint leaves formatting to the CLI without disabling correctness rules', async () => {
+    const eslint = new ESLint({
+        cwd: directory,
+        fix: true,
+        overrideConfigFile: true,
+        overrideConfig: [presets.base, presets.dprint],
+    })
+    const config = await eslint.calculateConfigForFile('base.js')
+    assert.equal(config.rules['max-len'][0], 0)
+    assert.equal(config.rules['import-x/order'][0], 0)
+
+    const [result] = await eslint.lintText('export const same=(left,right)=>left==right\n', { filePath: 'base.js' })
+    assert.ok(result.messages.some(({ ruleId }) => ruleId === 'eqeqeq'))
+    assert.equal(result.output, undefined)
+})
+
 test('TypeScript disables core rules already checked by the compiler', () => {
     const expected = eslintPluginTypescript.configs['eslint-recommended'].overrides[0].rules
 

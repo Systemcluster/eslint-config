@@ -14,7 +14,7 @@ const turbo = {
         '**/*.d.{ts,cts,mts}',
     ],
     plugins: {
-        'turbo': eslintPluginTurbo,
+        turbo: eslintPluginTurbo,
     },
     languageOptions: {},
     settings: {},

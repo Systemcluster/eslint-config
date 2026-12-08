@@ -15,7 +15,7 @@ const prettier = {
         '**/*.d.{ts,cts,mts}',
     ],
     plugins: {
-        'prettier': eslintPluginPrettier,
+        prettier: eslintPluginPrettier,
     },
     languageOptions: {},
     settings: {},
